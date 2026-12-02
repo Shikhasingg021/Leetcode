@@ -177,6 +177,7 @@
 | [0577-employee-bonus](https://github.com/Shikhasingg021/Leetcode/tree/main/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/Shikhasingg021/Leetcode/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/Shikhasingg021/Leetcode/tree/main/0595-big-countries/) | Easy |
+| [0619-biggest-single-number](https://github.com/Shikhasingg021/Leetcode/tree/main/0619-biggest-single-number/) | Easy |
 | [0620-not-boring-movies](https://github.com/Shikhasingg021/Leetcode/tree/main/0620-not-boring-movies/) | Easy |
 | [1075-project-employees-i](https://github.com/Shikhasingg021/Leetcode/tree/main/1075-project-employees-i/) | Easy |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Shikhasingg021/Leetcode/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
