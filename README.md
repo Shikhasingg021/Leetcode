@@ -172,6 +172,7 @@
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0180-consecutive-numbers](https://github.com/Shikhasingg021/Leetcode/tree/main/0180-consecutive-numbers/) | Medium |
 | [0197-rising-temperature](https://github.com/Shikhasingg021/Leetcode/tree/main/0197-rising-temperature/) | Easy |
 | [0550-game-play-analysis-iv](https://github.com/Shikhasingg021/Leetcode/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0577-employee-bonus](https://github.com/Shikhasingg021/Leetcode/tree/main/0577-employee-bonus/) | Easy |
