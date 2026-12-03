@@ -194,5 +194,6 @@
 | [1729-find-followers-count](https://github.com/Shikhasingg021/Leetcode/tree/main/1729-find-followers-count/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Shikhasingg021/Leetcode/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/Shikhasingg021/Leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+| [1789-primary-department-for-each-employee](https://github.com/Shikhasingg021/Leetcode/tree/main/1789-primary-department-for-each-employee/) | Easy |
 | [1934-confirmation-rate](https://github.com/Shikhasingg021/Leetcode/tree/main/1934-confirmation-rate/) | Medium |
 <!---LeetCode Topics End-->
