@@ -181,6 +181,7 @@
 | [0610-triangle-judgement](https://github.com/Shikhasingg021/Leetcode/tree/main/0610-triangle-judgement/) | Easy |
 | [0619-biggest-single-number](https://github.com/Shikhasingg021/Leetcode/tree/main/0619-biggest-single-number/) | Easy |
 | [0620-not-boring-movies](https://github.com/Shikhasingg021/Leetcode/tree/main/0620-not-boring-movies/) | Easy |
+| [0626-exchange-seats](https://github.com/Shikhasingg021/Leetcode/tree/main/0626-exchange-seats/) | Medium |
 | [1045-customers-who-bought-all-products](https://github.com/Shikhasingg021/Leetcode/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1075-project-employees-i](https://github.com/Shikhasingg021/Leetcode/tree/main/1075-project-employees-i/) | Easy |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Shikhasingg021/Leetcode/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
