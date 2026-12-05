@@ -172,6 +172,7 @@
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0176-second-highest-salary](https://github.com/Shikhasingg021/Leetcode/tree/main/0176-second-highest-salary/) | Medium |
 | [0180-consecutive-numbers](https://github.com/Shikhasingg021/Leetcode/tree/main/0180-consecutive-numbers/) | Medium |
 | [0185-department-top-three-salaries](https://github.com/Shikhasingg021/Leetcode/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0197-rising-temperature](https://github.com/Shikhasingg021/Leetcode/tree/main/0197-rising-temperature/) | Easy |
